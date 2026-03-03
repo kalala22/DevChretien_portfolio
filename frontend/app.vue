@@ -10,5 +10,6 @@ import NavBarView from "@/components/NavBarView.vue";
     <AboutView />
     <SkillsView />
     <ProjectsView />
+    <ContactView />
   </div>
 </template>
