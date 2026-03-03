@@ -32,14 +32,13 @@ watch(progress, (val) => {
 
 <template>
   <div
-    class="fixed top-0 left-0 right-0 h-1 bg-brand-neon z-[100] origin-left"
+    class="fixed top-0 left-0 right-0 h-1 bg-brand-red z-[100] origin-left"
     :style="{ transform: `scaleX(${springValues.scaleX})` }"
   ></div>
 </template>
 
 <style scoped>
-.bg-brand-neon {
-  background-color: #00ff88;
-  box-shadow: 0 0 10px rgba(0, 255, 136, 0.5);
+.bg-brand-red {
+  background-color: #dc2626;
 }
 </style>

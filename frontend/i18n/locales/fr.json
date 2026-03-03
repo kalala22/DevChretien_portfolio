@@ -1,0 +1,11 @@
+{
+  "footer": {
+    "rights": "© {year} Conçu et Développé par Chretien Kalala.",
+    "privacy": "Politique de confidentialité",
+    "terms": "Conditions d'utilisation"
+  },
+  "theme": {
+    "light": "Mode clair",
+    "dark": "Mode sombre"
+  }
+}

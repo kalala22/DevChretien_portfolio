@@ -27,7 +27,7 @@ import { Terminal, Code2, Sparkles, ChevronRight } from "lucide-vue-next";
           v-motion
           :initial="{ opacity: 0, x: -20 }"
           :enter="{ opacity: 1, x: 0 }"
-          class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-brand-red/10 border border-brand-red/20 text-brand-red text-xs font-bold uppercase tracking-wider mb-6"
+          class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-brand-red/10 border border-brand-red/20 text-brand-red text-xs font-bold uppercase tracking-wider mb-6 mt-10"
         >
           <Sparkles :size="14" />
           <span>Available for new projects</span>
@@ -80,7 +80,7 @@ import { Terminal, Code2, Sparkles, ChevronRight } from "lucide-vue-next";
       >
         <div class="animate-float">
           <div
-            class="glass rounded-2xl overflow-hidden border-white/20 shadow-[0_0_50px_rgba(16,185,129,0.15)]"
+            class="glass rounded-2xl overflow-hidden border-white/20 shadow-[0_0_50px_rgba(185,28,28,0.15)]"
           >
             <!-- IDE Header -->
             <div
@@ -95,7 +95,7 @@ import { Terminal, Code2, Sparkles, ChevronRight } from "lucide-vue-next";
                 class="flex space-x-4 text-[10px] font-mono text-slate-500 uppercase tracking-widest"
               >
                 <span>Projects.tsx</span>
-                <span class="text-brand-green">Skills.vue</span>
+                <span class="text-brand-red">Skills.vue</span>
                 <span>Contact.ts</span>
               </div>
               <div class="w-12" />
@@ -152,10 +152,10 @@ import { Terminal, Code2, Sparkles, ChevronRight } from "lucide-vue-next";
 
         <!-- Decorative elements -->
         <div
-          class="absolute -bottom-6 -left-6 w-24 h-24 bg-brand-green/20 rounded-full blur-2xl"
+          class="absolute -bottom-6 -left-6 w-24 h-24 bg-brand-red/20 rounded-full blur-2xl"
         />
         <div
-          class="absolute -top-6 -right-6 w-32 h-32 bg-brand-neon/10 rounded-full blur-3xl"
+          class="absolute -top-6 -right-6 w-32 h-32 bg-brand-red/10 rounded-full blur-3xl"
         />
       </div>
     </div>

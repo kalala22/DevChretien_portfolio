@@ -25,7 +25,7 @@ const navLinks = [
         :enter="{ opacity: 1, x: 0 }"
         class="text-2xl font-bold tracking-tighter"
       >
-        Dev<span class="text-brand-green">Chretien</span>
+        Dev<span class="text-brand-red">Chretien</span>
       </div>
 
       <!-- Desktop Nav -->
@@ -37,7 +37,7 @@ const navLinks = [
           v-motion
           :initial="{ opacity: 0, y: -10 }"
           :enter="{ opacity: 1, y: 0, transition: { delay: i * 100 } }"
-          class="text-sm font-medium text-slate-400 hover:text-brand-neon transition-colors"
+          class="text-sm font-medium text-slate-400 hover:text-brand-red transition-colors"
         >
           {{ link.name }}
         </a>
@@ -69,10 +69,7 @@ const navLinks = [
       leave-from-class="opacity-100 translate-y-0"
       leave-to-class="opacity-0 -translate-y-2"
     >
-      <div
-        v-if="isOpen"
-        class="md:hidden glass border-x-0 border-t border-white/10 text-white"
-      >
+      <div v-if="isOpen" class="md:hidden glass text-white">
         <div class="flex flex-col p-6 space-y-4">
           <a
             v-for="link in navLinks"
