@@ -8,11 +8,11 @@
   }
   
   .text-glow {
-    text-shadow: 0 0 20px rgba(0, 255, 136, 0.4);
+    text-shadow: 0 0 20px rgba(185, 28, 28, 0.4);
   }
 
   .btn-primary {
-    @apply px-8 py-4 bg-brand-green text-bg-dark font-bold rounded-xl hover:bg-white transition-all duration-300 shadow-[0_0_30px_rgba(0,255,136,0.3)] hover:shadow-[0_0_40px_rgba(255,255,255,0.2)] hover:-translate-y-1 active:scale-95;
+    @apply px-8 py-4 bg-brand-red text-bg-dark font-bold rounded-xl hover:bg-white transition-all duration-300 shadow-[0_0_30px_rgba(185,28,28,0.3)] hover:shadow-[0_0_40px_rgba(185,28,28,0.4)] hover:-translate-y-1 active:scale-95;
   }
 
   .btn-secondary {

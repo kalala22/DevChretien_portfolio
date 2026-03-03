@@ -8,10 +8,10 @@ import { Terminal, Code2, Sparkles, ChevronRight } from "lucide-vue-next";
   >
     <!-- Background Glows -->
     <div
-      class="absolute top-1/4 -left-20 w-96 h-96 bg-brand-green/10 rounded-full blur-[120px]"
+      class="absolute top-1/4 -left-20 w-96 h-96 bg-brand-red/10 rounded-full blur-[120px]"
     />
     <div
-      class="absolute bottom-1/4 -right-20 w-96 h-96 bg-brand-neon/5 rounded-full blur-[120px]"
+      class="absolute bottom-1/4 -right-20 w-96 h-96 bg-brand-red/5 rounded-full blur-[120px]"
     />
 
     <div
@@ -27,7 +27,7 @@ import { Terminal, Code2, Sparkles, ChevronRight } from "lucide-vue-next";
           v-motion
           :initial="{ opacity: 0, x: -20 }"
           :enter="{ opacity: 1, x: 0 }"
-          class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-brand-green/10 border border-brand-green/20 text-brand-green text-xs font-bold uppercase tracking-wider mb-6"
+          class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-brand-red/10 border border-brand-red/20 text-brand-red text-xs font-bold uppercase tracking-wider mb-6"
         >
           <Sparkles :size="14" />
           <span>Available for new projects</span>
@@ -37,7 +37,7 @@ import { Terminal, Code2, Sparkles, ChevronRight } from "lucide-vue-next";
           class="text-5xl md:text-7xl font-bold tracking-tight leading-[1.1] mb-6"
         >
           The Full-Stack <br />
-          <span class="text-brand-green text-glow">Developer</span> Experience
+          <span class="text-brand-red text-glow">Developer</span> Experience
         </h1>
 
         <p class="text-xl text-slate-400 max-w-lg mb-10 leading-relaxed">
