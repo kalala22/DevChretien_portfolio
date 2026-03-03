@@ -4,6 +4,9 @@ import NavBarView from "@/components/NavBarView.vue";
 
 <template>
   <div>
+    <ScrollProgress />
     <NavBarView />
+    <HeroView />
+    <SkillsView />
   </div>
 </template>
