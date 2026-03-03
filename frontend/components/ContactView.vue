@@ -46,7 +46,11 @@ const handleSubmit = (e: Event) => {
                 >
                   Email
                 </p>
-                <p class="font-medium">hello@devchretien.com</p>
+                <a
+                  href="mailto:chretienkalala22@gmail.com"
+                  class="font-medium hover:text-brand-green transition-colors"
+                  >chretienkalala22@gmail.com</a
+                >
               </div>
             </div>
             <div class="flex items-center space-x-4">
@@ -63,19 +67,16 @@ const handleSubmit = (e: Event) => {
                 </p>
                 <div class="flex space-x-4 mt-1">
                   <a
-                    href="#"
-                    class="text-slate-400 hover:text-white transition-colors"
+                    href="https://github.com/kalala22"
+                    target="_blank"
+                    class="font-medium hover:text-brand-green transition-colors"
                     ><Github :size="18"
                   /></a>
                   <a
-                    href="#"
-                    class="text-slate-400 hover:text-white transition-colors"
+                    href="https://www.linkedin.com/in/chretienkalala"
+                    target="_blank"
+                    class="font-medium hover:text-brand-green transition-colors"
                     ><Linkedin :size="18"
-                  /></a>
-                  <a
-                    href="#"
-                    class="text-slate-400 hover:text-white transition-colors"
-                    ><Twitter :size="18"
                   /></a>
                 </div>
               </div>
@@ -103,7 +104,7 @@ const handleSubmit = (e: Event) => {
                 >
                 <input
                   type="text"
-                  placeholder="John Doe"
+                  placeholder="Esther Hadassa"
                   class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 focus:outline-none focus:border-brand-green/50 transition-colors"
                 />
               </div>
