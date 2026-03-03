@@ -29,3 +29,33 @@ export const SKILLS = [
   { name: 'Postman', category: 'Tools', icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg' },
   { name: 'Vite', category: 'Tools', icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/vitejs/vitejs-original.svg' },
 ];
+
+export const PROJECTS = [
+  {
+    id: 1,
+    title: 'CloudNexus SaaS',
+    description: 'A comprehensive cloud management platform built with Nuxt 3, Supabase, and Stripe integration.',
+    image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800',
+    techStack: ['Nuxt 3', 'TypeScript', 'Supabase', 'Tailwind'],
+    liveUrl: '#',
+    githubUrl: '#'
+  },
+  {
+    id: 2,
+    title: 'EchoStream AI',
+    description: 'Real-time audio processing and transcription service using OpenAI Whisper and WebSockets.',
+    image: 'https://images.unsplash.com/photo-1589254065878-42c9da997008?auto=format&fit=crop&q=80&w=800',
+    techStack: ['React', 'Node.js', 'OpenAI', 'Redis'],
+    liveUrl: '#',
+    githubUrl: '#'
+  },
+  {
+    id: 3,
+    title: 'NeonDrive E-commerce',
+    description: 'High-performance automotive parts store with advanced filtering and 3D preview features.',
+    image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800',
+    techStack: ['Vue 3', 'Three.js', 'PostgreSQL', 'Docker'],
+    liveUrl: '#',
+    githubUrl: '#'
+  }
+];

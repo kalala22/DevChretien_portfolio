@@ -8,5 +8,6 @@ import NavBarView from "@/components/NavBarView.vue";
     <NavBarView />
     <HeroView />
     <SkillsView />
+    <ProjectsView />
   </div>
 </template>
