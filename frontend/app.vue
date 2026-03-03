@@ -11,5 +11,6 @@ import NavBarView from "@/components/NavBarView.vue";
     <SkillsView />
     <ProjectsView />
     <ContactView />
+    <FooterView />
   </div>
 </template>
