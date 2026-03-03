@@ -7,6 +7,7 @@ import NavBarView from "@/components/NavBarView.vue";
     <ScrollProgress />
     <NavBarView />
     <HeroView />
+    <AboutView />
     <SkillsView />
     <ProjectsView />
   </div>

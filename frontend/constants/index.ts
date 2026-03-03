@@ -59,3 +59,24 @@ export const PROJECTS = [
     githubUrl: '#'
   }
 ];
+
+export const TIMELINE = [
+  {
+    year: '2023 - Present',
+    title: 'Senior Full-Stack Developer',
+    company: 'TechFlow Solutions',
+    description: 'Leading the development of high-performance web applications and mentoring junior developers in modern best practices.'
+  },
+  {
+    year: '2021 - 2023',
+    title: 'Full-Stack Developer',
+    company: 'Innovate Digital',
+    description: 'Designed and implemented scalable SaaS architectures and real-time data processing systems.'
+  },
+  {
+    year: '2019 - 2021',
+    title: 'Frontend Developer',
+    company: 'Creative Studio',
+    description: 'Built immersive user interfaces and creative web experiences using React and advanced CSS/Animations.'
+  }
+];
