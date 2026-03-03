@@ -4,30 +4,41 @@ export const SKILLS = [
   { name: 'Vue / Nuxt', category: 'Frontend', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg' },
   { name: 'TypeScript', category: 'Frontend', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg' },
   { name: 'Tailwind CSS', category: 'Frontend', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original-wordmark.svg' },
+  { name: 'HTML', category: 'Frontend', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg' },
+  { name: 'CSS', category: 'Frontend', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg' },
+  { name: 'JavaScript', category: 'Frontend', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg' },
   
   // Backend
   { name: 'Node.js', category: 'Backend', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg' },
   { name: 'Python', category: 'Backend', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg' },
-  { name: 'Go', category: 'Backend', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg' },
-  { name: 'NestJS', category: 'Backend', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg' },
+  {name: 'AdonisJs', category: 'Backend', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/adonisjs/adonisjs-original.svg'},
+  {name: 'Arduino', category: 'Backend', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg'},
 
   // Database
   { name: 'PostgreSQL', category: 'Database', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg' },
   { name: 'MongoDB', category: 'Database', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg' },
-  { name: 'Redis', category: 'Database', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg' },
-  { name: 'Supabase', category: 'Database', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg' },
+ 
 
   // DevOps
-  { name: 'Docker', category: 'DevOps', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg' },
-  { name: 'AWS', category: 'DevOps', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg' },
-  { name: 'GitHub Actions', category: 'DevOps', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg' },
-  { name: 'Kubernetes', category: 'DevOps', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg' },
+//   { name: 'Docker', category: 'DevOps', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg' },
+//   { name: 'GitHub Actions', category: 'DevOps', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg' },
+  
 
   // Tools
   { name: 'Git', category: 'Tools', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg' },
   { name: 'Figma', category: 'Tools', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg' },
   { name: 'Postman', category: 'Tools', icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg' },
   { name: 'Vite', category: 'Tools', icon: 'https://raw.githubusercontent.com/devicons/devicon/master/icons/vitejs/vitejs-original.svg' },
+  { name: 'Canva', category: 'Tools', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/canva/canva-original.svg' },
+  { name: 'Vscode', category: 'Tools', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg' },
+
+  // Mobile
+  { name: 'Flutter', category: 'Mobile', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg' },
+  { name: 'Dart', category: 'Mobile', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg' },
+  { name: 'Android', category: 'Mobile', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/android/android-original.svg' },
+  {name: 'Apple', category: 'Mobile', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apple/apple-original.svg'},
+  { name: 'React Native', category: 'Mobile', icon: 'https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg' },
+  
 ];
 
 export const PROJECTS = [
@@ -62,21 +73,21 @@ export const PROJECTS = [
 
 export const TIMELINE = [
   {
-    year: '2023 - Present',
-    title: 'Senior Full-Stack Developer',
-    company: 'TechFlow Solutions',
-    description: 'Leading the development of high-performance web applications and mentoring junior developers in modern best practices.'
-  },
-  {
-    year: '2021 - 2023',
-    title: 'Full-Stack Developer',
-    company: 'Innovate Digital',
-    description: 'Designed and implemented scalable SaaS architectures and real-time data processing systems.'
-  },
-  {
-    year: '2019 - 2021',
+    year: '2025 - Present',
     title: 'Frontend Developer',
-    company: 'Creative Studio',
-    description: 'Built immersive user interfaces and creative web experiences using React and advanced CSS/Animations.'
+    company: 'Kadea Academy',
+    description: "Ingénierie Pédagogique : Participation à la conception et à la structuration de modules de cours interactifs (JavaScript, Responsive Design). Gestion de Plateforme (LMS) : Mise en place opérationnelle et intégration des parcours de formation sur online.kadea.co. Accessibilité Numérique : Optimisation des contenus pour le programme ConnectU (accès gratuit via Vodacom), favorisant l'inclusion numérique. Assurance Qualité : Tests de conformité technique et éditoriale pour garantir une expérience d'apprentissage fluide."
+  },
+  {
+    year: 'De janvier 2025 à septembre 2025',
+    title: 'Développeur Full stack Freelance',
+    company: 'Kadea Academy',
+    description: "Développement Frontend : Création d'interfaces utilisateurs dynamiques et réactives (SPA) avec Vue.js, avec un focus sur le Responsive Design. Architecture Backend : Conception d'API robustes et scalables en utilisant le framework AdonisJs. Sécurité Applicative : Implémentation de systèmes d'authentification sécurisés (JWT/Sessions) et gestion des contrôles d'accès (RBAC). DevOps : Configuration et gestion des environnements de développement, test et production (Déploiement sur VPS, gestion de bases de données)."
+  },
+  {
+    year: 'De juillet 2022 à septembre 2022',
+    title: 'Stagiaire en réseau informatique',
+    company: 'UNIVESITIC/ISTA, Kinshasa',
+    description: "Installation, configuration et maintenance des équipements réseau (routeurs, commutateurs, pare-feu, serveurs, points d’accès sans fil, etc.). Supervision et surveillance du réseau pour assurer sa performance, sa sécurité et disponibilité."
   }
 ];

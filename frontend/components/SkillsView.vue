@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { SKILLS } from "../constants";
 
-const categories = ["Frontend", "Backend", "Database", "DevOps", "Tools"];
+const categories = ["Frontend", "Backend", "Database", "Tools", "Mobile"];
 
 const getSkillsByCategory = (category: string) => {
   return SKILLS.filter((s) => s.category === category);
