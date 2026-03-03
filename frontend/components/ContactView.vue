@@ -26,7 +26,7 @@ const handleSubmit = (e: Event) => {
         >
           <h2 class="text-4xl font-bold mb-6">
             Let's build <br />
-            <span class="text-brand-green">something great</span>
+            <span class="text-brand-red">something great</span>
           </h2>
           <p class="text-slate-400 mb-12 max-w-md">
             Have a project in mind or just want to say hi? Feel free to reach
@@ -36,7 +36,7 @@ const handleSubmit = (e: Event) => {
           <div class="space-y-8">
             <div class="flex items-center space-x-4">
               <div
-                class="w-12 h-12 rounded-xl glass flex items-center justify-center text-brand-green"
+                class="w-12 h-12 rounded-xl glass flex items-center justify-center text-brand-red"
               >
                 <Mail :size="20" />
               </div>
@@ -48,14 +48,14 @@ const handleSubmit = (e: Event) => {
                 </p>
                 <a
                   href="mailto:chretienkalala22@gmail.com"
-                  class="font-medium hover:text-brand-green transition-colors"
+                  class="font-medium hover:text-brand-red transition-colors"
                   >chretienkalala22@gmail.com</a
                 >
               </div>
             </div>
             <div class="flex items-center space-x-4">
               <div
-                class="w-12 h-12 rounded-xl glass flex items-center justify-center text-brand-green"
+                class="w-12 h-12 rounded-xl glass flex items-center justify-center text-brand-red"
               >
                 <MessageSquare :size="20" />
               </div>
@@ -69,13 +69,13 @@ const handleSubmit = (e: Event) => {
                   <a
                     href="https://github.com/kalala22"
                     target="_blank"
-                    class="font-medium hover:text-brand-green transition-colors"
+                    class="font-medium hover:text-brand-red transition-colors"
                     ><Github :size="18"
                   /></a>
                   <a
                     href="https://www.linkedin.com/in/chretienkalala"
                     target="_blank"
-                    class="font-medium hover:text-brand-green transition-colors"
+                    class="font-medium hover:text-brand-red transition-colors"
                     ><Linkedin :size="18"
                   /></a>
                 </div>

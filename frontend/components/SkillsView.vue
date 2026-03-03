@@ -18,7 +18,7 @@ const getSkillsByCategory = (category: string) => {
           :visible-once="{ opacity: 1, y: 0, transition: { duration: 600 } }"
           class="text-4xl font-bold mb-4"
         >
-          Technical <span class="text-brand-green">Expertise</span>
+          Technical <span class="text-brand-red">Expertise</span>
         </h2>
         <p class="text-slate-400 max-w-xl">
           A comprehensive stack of modern technologies I use to build
@@ -37,7 +37,7 @@ const getSkillsByCategory = (category: string) => {
             y: 0,
             transition: { delay: idx * 100, duration: 600 },
           }"
-          class="glass p-8 rounded-2xl group hover:border-brand-green/30 transition-all duration-500"
+          class="glass p-8 rounded-2xl group hover:border-brand-red/30 transition-all duration-500"
         >
           <h3 class="text-xl font-bold mb-6 flex items-center justify-between">
             {{ cat }}

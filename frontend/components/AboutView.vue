@@ -14,7 +14,7 @@ import { Target, Zap } from "lucide-vue-next";
           :visible-once="{ opacity: 1, x: 0, transition: { duration: 800 } }"
         >
           <h2 class="text-4xl font-bold mb-8">
-            About <span class="text-brand-green">Chretien Kalala</span>
+            About <span class="text-brand-red">Chretien Kalala</span>
           </h2>
 
           <div class="space-y-6 text-slate-400 leading-relaxed">
@@ -31,7 +31,7 @@ import { Target, Zap } from "lucide-vue-next";
 
           <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-12">
             <div class="p-6 rounded-2xl bg-white/5 border border-white/10">
-              <Target class="text-brand-green mb-4" :size="24" />
+              <Target class="text-brand-red mb-4" :size="24" />
               <h4 class="font-bold mb-2">My Goal</h4>
               <p class="text-sm text-slate-500">
                 To create software that is not only functional but also a joy to
@@ -39,7 +39,7 @@ import { Target, Zap } from "lucide-vue-next";
               </p>
             </div>
             <div class="p-6 rounded-2xl bg-white/5 border border-white/10">
-              <Zap class="text-brand-green mb-4" :size="24" />
+              <Zap class="text-brand-red mb-4" :size="24" />
               <h4 class="font-bold mb-2">My Vision</h4>
               <p class="text-sm text-slate-500">
                 Pushing the boundaries of what's possible on the web through
@@ -57,7 +57,7 @@ import { Target, Zap } from "lucide-vue-next";
           class="relative"
         >
           <div
-            class="absolute left-0 top-0 bottom-0 w-px bg-gradient-to-b from-brand-green/50 via-brand-green/10 to-transparent ml-4"
+            class="absolute left-0 top-0 bottom-0 w-px bg-gradient-to-b from-brand-red/50 via-brand-red/10 to-transparent ml-4"
           />
 
           <div class="space-y-12 pl-12">
@@ -74,10 +74,10 @@ import { Target, Zap } from "lucide-vue-next";
               class="relative"
             >
               <div
-                class="absolute -left-[52px] top-1 w-4 h-4 rounded-full bg-brand-green shadow-[0_0_10px_rgba(16,185,129,0.5)] border-4 border-[#020617]"
+                class="absolute -left-[52px] top-1 w-4 h-4 rounded-full bg-brand-red shadow-[0_0_10px_rgba(185,28,28,0.5)] border-4 border-[#020617]"
               />
               <span
-                class="text-xs font-mono text-brand-green font-bold uppercase tracking-widest mb-2 block"
+                class="text-xs font-mono text-brand-red font-bold uppercase tracking-widest mb-2 block"
               >
                 {{ item.year }}
               </span>

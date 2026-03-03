@@ -16,7 +16,7 @@ import { ExternalLink, Github } from "lucide-vue-next";
             :visible-once="{ opacity: 1, y: 0, transition: { duration: 600 } }"
             class="text-4xl font-bold mb-4"
           >
-            Featured <span class="text-brand-green">Projects</span>
+            Featured <span class="text-brand-red">Projects</span>
           </h2>
           <p class="text-slate-400 max-w-xl">
             Selection of my most impactful works, from complex SaaS platforms to
@@ -25,7 +25,7 @@ import { ExternalLink, Github } from "lucide-vue-next";
         </div>
         <a
           href="#"
-          class="text-brand-green font-medium hover:text-brand-neon transition-colors flex items-center space-x-2"
+          class="text-brand-red font-medium hover:text-brand-red transition-colors flex items-center space-x-2"
         >
           <span>View all projects</span>
           <ExternalLink :size="16" />
@@ -43,7 +43,7 @@ import { ExternalLink, Github } from "lucide-vue-next";
             scale: 1,
             transition: { delay: idx * 100, duration: 600 },
           }"
-          class="group relative glass rounded-2xl overflow-hidden hover:border-brand-green/40 transition-all duration-500"
+          class="group relative glass rounded-2xl overflow-hidden hover:border-brand-red/40 transition-all duration-500"
         >
           <!-- Image Container -->
           <div class="relative h-56 overflow-hidden">
@@ -70,7 +70,7 @@ import { ExternalLink, Github } from "lucide-vue-next";
               </span>
             </div>
             <h3
-              class="text-xl font-bold mb-3 group-hover:text-brand-green transition-colors"
+              class="text-xl font-bold mb-3 group-hover:text-brand-red transition-colors"
             >
               {{ project.title }}
             </h3>
@@ -81,14 +81,14 @@ import { ExternalLink, Github } from "lucide-vue-next";
             <div class="flex items-center space-x-4">
               <a
                 :href="project.liveUrl"
-                class="flex items-center space-x-2 text-sm font-bold text-white hover:text-brand-green transition-colors"
+                class="flex items-center space-x-2 text-sm font-bold text-white hover:text-brand-red transition-colors"
               >
                 <ExternalLink :size="16" />
                 <span>Live Demo</span>
               </a>
               <a
                 :href="project.githubUrl"
-                class="flex items-center space-x-2 text-sm font-bold text-slate-400 hover:text-white transition-colors"
+                class="flex items-center space-x-2 text-sm font-bold text-slate-400 hover:text-brand-red transition-colors"
               >
                 <Github :size="16" />
                 <span>Source</span>
