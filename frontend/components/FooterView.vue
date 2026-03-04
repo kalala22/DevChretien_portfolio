@@ -1,16 +1,11 @@
 <script setup lang="ts">
-import { Sun, Moon, Languages } from "lucide-vue-next";
+// import { Sun, Moon } from "lucide-vue-next";
 
-const { t, locale, setLocale } = useI18n();
 const colorMode = useColorMode();
 const currentYear = new Date().getFullYear();
 
 const toggleTheme = () => {
   colorMode.preference = colorMode.value === "dark" ? "light" : "dark";
-};
-
-const toggleLanguage = () => {
-  setLocale(locale.value === "en" ? "fr" : "en");
 };
 </script>
 
@@ -23,21 +18,12 @@ const toggleLanguage = () => {
         <div
           class="text-xs text-slate-500 dark:text-slate-400 uppercase tracking-widest"
         >
-          {{ t("footer.rights", { year: currentYear }) }}
+          © {{ currentYear }} Conçu et Développé par Chretien Kalala.
         </div>
 
         <div class="flex flex-wrap items-center justify-center gap-6">
-          <!-- Language Switcher -->
-          <button
-            @click="toggleLanguage"
-            class="flex items-center space-x-2 text-xs font-mono text-slate-500 hover:text-brand-red transition-colors uppercase tracking-widest px-3 py-1.5 rounded-full border border-white/10 hover:border-brand-red/50"
-          >
-            <Languages :size="14" />
-            <span>{{ locale === "en" ? "Français" : "English" }}</span>
-          </button>
-
           <!-- Theme Switcher -->
-          <button
+          <!-- <button
             @click="toggleTheme"
             class="flex items-center space-x-2 text-xs font-mono text-slate-500 hover:text-brand-red transition-colors uppercase tracking-widest px-3 py-1.5 rounded-full border border-white/10 hover:border-brand-red/50"
           >
@@ -46,9 +32,9 @@ const toggleLanguage = () => {
               :size="14"
             />
             <span>{{
-              colorMode.value === "dark" ? t("theme.light") : t("theme.dark")
+              colorMode.value === "dark" ? "MODE CLAIR" : "MODE SOMBRE"
             }}</span>
-          </button>
+          </button> -->
         </div>
       </div>
     </div>
