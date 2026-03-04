@@ -44,11 +44,11 @@ export const SKILLS = [
 export const PROJECTS = [
   {
     id: 1,
-    title: 'CloudNexus SaaS',
-    description: 'A comprehensive cloud management platform built with Nuxt 3, Supabase, and Stripe integration.',
+    title: 'Projet Le Monde Rural',
+    description: "Développement d'un site web pour 'Le Monde Rural', une association dédiée à la promotion et au soutien des communautés rurales. Le site vise à fournir des informations, des ressources et une plateforme de communication pour les membres de l'association et le grand public.",
     image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800',
-    techStack: ['Nuxt 3', 'TypeScript', 'Supabase', 'Tailwind'],
-    liveUrl: '#',
+    techStack: ['VueJs', 'TypeScript', 'Tailwind'],
+    liveUrl: 'https://www.lemonderural.net/',
     githubUrl: '#'
   },
   {

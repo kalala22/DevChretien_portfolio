@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { PROJECTS } from "../constants";
+import type { Project } from "../constants/types";
 import { ExternalLink, Github } from "lucide-vue-next";
 </script>
 
@@ -34,7 +35,7 @@ import { ExternalLink, Github } from "lucide-vue-next";
 
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
         <div
-          v-for="(project, idx) in PROJECTS"
+          v-for="(project, idx) in PROJECTS as Project[]"
           :key="project.id"
           v-motion
           :initial="{ opacity: 0, scale: 0.95 }"
@@ -87,7 +88,7 @@ import { ExternalLink, Github } from "lucide-vue-next";
                 <span>Voir le projet</span>
               </a>
               <a
-                :href="project.githubUrl"
+                :href="project.githubUrl || '#'"
                 class="flex items-center space-x-2 text-sm font-bold text-slate-400 hover:text-brand-red transition-colors"
               >
                 <Github :size="16" />
