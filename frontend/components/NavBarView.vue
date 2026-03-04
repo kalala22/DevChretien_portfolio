@@ -5,9 +5,9 @@ import { Menu, X, Github, Linkedin } from "lucide-vue-next";
 const isOpen = ref(false);
 
 const navLinks = [
-  { name: "Projects", href: "#projects" },
-  { name: "Skills", href: "#skills" },
-  { name: "About", href: "#about" },
+  { name: "Projets", href: "#projects" },
+  { name: "Compétences", href: "#skills" },
+  { name: "À propos", href: "#about" },
   { name: "Contact", href: "#contact" },
 ];
 </script>
