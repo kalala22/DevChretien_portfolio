@@ -36,7 +36,7 @@ import {
           class="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-brand-red/10 border border-brand-red/20 text-brand-red text-xs font-bold uppercase tracking-wider mb-6 mt-10"
         >
           <Sparkles :size="14" />
-          <span>Available for new projects</span>
+          <span>Disponible pour de nouveaux projets</span>
         </div>
 
         <h1
@@ -47,8 +47,9 @@ import {
         </h1>
 
         <p class="text-xl text-slate-400 max-w-lg mb-10 leading-relaxed">
-          I build scalable, performant and elegant web applications. Specialized
-          in modern SaaS architectures and immersive user interfaces.
+          Je construis des applications web évolutives, performantes et
+          élégantes. Spécialisé dans les architectures SaaS modernes et les
+          interfaces utilisateur immersives.
         </p>
 
         <div class="flex flex-col gap-6">
@@ -61,7 +62,7 @@ import {
               <span>Voir mon CV</span>
               <ArrowUpRight :size="20" />
             </a>
-            <a href="#contact" class="btn-secondary"> Contact Me </a>
+            <a href="#contact" class="btn-secondary"> Contacter-moi</a>
           </div>
 
           <!-- Tech Stack Badge -->
@@ -127,7 +128,7 @@ import {
               <div class="flex space-x-4">
                 <span class="text-slate-600">02</span>
                 <p class="pl-4">
-                  name: <span class="text-emerald-400">'DevChretien'</span>,
+                  name: <span class="text-emerald-400">'Chretien Kalala'</span>,
                 </p>
               </div>
               <div class="flex space-x-4">
@@ -141,7 +142,7 @@ import {
                 <span class="text-slate-600">04</span>
                 <p class="pl-4">
                   passion:
-                  <span class="text-emerald-400">'Clean Code & UX'</span>,
+                  <span class="text-emerald-400">'Clean Code & UI/UX'</span>,
                 </p>
               </div>
               <div class="flex space-x-4">
