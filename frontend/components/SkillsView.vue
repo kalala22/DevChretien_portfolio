@@ -18,11 +18,11 @@ const getSkillsByCategory = (category: string) => {
           :visible-once="{ opacity: 1, y: 0, transition: { duration: 600 } }"
           class="text-4xl font-bold mb-4"
         >
-          Technical <span class="text-brand-red">Expertise</span>
+          Mes <span class="text-brand-red">Expertises</span>
         </h2>
         <p class="text-slate-400 max-w-xl">
-          A comprehensive stack of modern technologies I use to build
-          high-performance applications.
+          Un ensemble complet de technologies modernes que j'utilise pour créer
+          des applications performantes.
         </p>
       </div>
 
