@@ -25,12 +25,13 @@ const handleSubmit = (e: Event) => {
           :visible-once="{ opacity: 1, y: 0, transition: { duration: 600 } }"
         >
           <h2 class="text-4xl font-bold mb-6">
-            Let's build <br />
-            <span class="text-brand-red">something great</span>
+            Parlons de <br />
+            <span class="text-brand-red">quelque chose de génial</span>
           </h2>
           <p class="text-slate-400 mb-12 max-w-md">
-            Have a project in mind or just want to say hi? Feel free to reach
-            out. I'm always open to discussing new opportunities.
+            Vous avez un projet en tête ou voulez simplement dire bonjour ?
+            N'hésitez pas à me contacter. Je suis toujours ouvert à discuter de
+            nouvelles opportunités.
           </p>
 
           <div class="space-y-8">
@@ -100,7 +101,7 @@ const handleSubmit = (e: Event) => {
               <div class="space-y-2">
                 <label
                   class="text-xs font-bold text-slate-500 uppercase tracking-wider"
-                  >Name</label
+                  >Nom complet</label
                 >
                 <input
                   type="text"
@@ -111,11 +112,11 @@ const handleSubmit = (e: Event) => {
               <div class="space-y-2">
                 <label
                   class="text-xs font-bold text-slate-500 uppercase tracking-wider"
-                  >Email</label
+                  >Adresse e-mail</label
                 >
                 <input
                   type="email"
-                  placeholder="john@example.com"
+                  placeholder="esther@exemple.com"
                   class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 focus:outline-none focus:border-brand-green/50 transition-colors"
                 />
               </div>
@@ -123,29 +124,29 @@ const handleSubmit = (e: Event) => {
             <div class="space-y-2">
               <label
                 class="text-xs font-bold text-slate-500 uppercase tracking-wider"
-                >Subject</label
+                >Sujet</label
               >
               <input
                 type="text"
-                placeholder="Project Inquiry"
+                placeholder="Demande de projet"
                 class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 focus:outline-none focus:border-brand-green/50 transition-colors"
               />
             </div>
             <div class="space-y-2">
               <label
                 class="text-xs font-bold text-slate-500 uppercase tracking-wider"
-                >Message</label
+                >Votre message</label
               >
               <textarea
                 rows="4"
-                placeholder="Tell me about your project..."
+                placeholder="Dites-moi en plus sur votre projet..."
                 class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 focus:outline-none focus:border-brand-green/50 transition-colors resize-none"
               />
             </div>
             <button
               class="btn-primary w-full flex items-center justify-center space-x-2"
             >
-              <span>Send Message</span>
+              <span>Envoyer le message</span>
               <Send :size="18" />
             </button>
           </form>
