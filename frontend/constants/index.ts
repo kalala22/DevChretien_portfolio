@@ -46,28 +46,28 @@ export const PROJECTS = [
     id: 1,
     title: 'Projet Le Monde Rural',
     description: "Développement d'un site web pour 'Le Monde Rural', une association dédiée à la promotion et au soutien des communautés rurales. Le site vise à fournir des informations, des ressources et une plateforme de communication pour les membres de l'association et le grand public.",
-    image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800',
+    image: 'https://images.unsplash.com/photo-1471771450139-6bfdb4b2609a?auto=format&fit=crop&q=80&w=800',
     techStack: ['VueJs', 'TypeScript', 'Tailwind'],
     liveUrl: 'https://www.lemonderural.net/',
-    githubUrl: '#'
+    githubUrl: ''
   },
   {
     id: 2,
-    title: 'EchoStream AI',
-    description: 'Real-time audio processing and transcription service using OpenAI Whisper and WebSockets.',
-    image: 'https://images.unsplash.com/photo-1589254065878-42c9da997008?auto=format&fit=crop&q=80&w=800',
-    techStack: ['React', 'Node.js', 'OpenAI', 'Redis'],
-    liveUrl: '#',
-    githubUrl: '#'
+    title: 'Portfolio Photographe',
+    description: "Développement d’un portfolio en ligne pour un photographe, mettant en valeur ses œuvres à travers une galerie d’images interactive et responsive. Le site inclut des sections pour la biographie, les services proposés et un formulaire de contact, offrant ainsi une expérience utilisateur fluide et immersive.",
+    image: 'https://images.unsplash.com/photo-1664768160237-069ee0f85942?auto=format&fit=crop&q=80&w=800',
+    techStack: ['React', 'TypeScript', 'Tailwind'],
+    liveUrl: "https://photographer-porfolio-one.vercel.app",
+    githubUrl: 'https://github.com/kalala22/photographer_porfolio'
   },
   {
     id: 3,
-    title: 'NeonDrive E-commerce',
-    description: 'High-performance automotive parts store with advanced filtering and 3D preview features.',
+    title: 'Project Clone Netflix',
+    description: "J’ai réalisé un clone de l’interface Netflix en utilisant uniquement HTML et CSS, afin de renforcer mes compétences en intégration web.",
     image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=800',
-    techStack: ['Vue 3', 'Three.js', 'PostgreSQL', 'Docker'],
-    liveUrl: '#',
-    githubUrl: '#'
+    techStack: ['HTML', 'CSS'],
+    liveUrl: '',
+    githubUrl: ''
   }
 ];
 
