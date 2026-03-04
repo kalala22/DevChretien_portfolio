@@ -14,36 +14,32 @@ import { Target, Zap } from "lucide-vue-next";
           :visible-once="{ opacity: 1, x: 0, transition: { duration: 800 } }"
         >
           <h2 class="text-4xl font-bold mb-8">
-            About <span class="text-brand-red">Chretien Kalala</span>
+            À propos de <span class="text-brand-red">Chretien Kalala</span>
           </h2>
 
           <div class="space-y-6 text-slate-400 leading-relaxed">
             <p>
-              I'm a Full-Stack Developer with a passion for building digital
-              products that combine technical excellence with exceptional user
-              experience.
-            </p>
-            <p>
-              Creative and versatile, my experience in photography and graphic
-              design brings a unique visual touch to my projects.
+              Je suis un Développeur Full-Stack avec une passion pour la
+              création de produits numériques qui allient excellence technique
+              et expérience utilisateur exceptionnelle.
             </p>
           </div>
 
           <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-12">
             <div class="p-6 rounded-2xl bg-white/5 border border-white/10">
               <Target class="text-brand-red mb-4" :size="24" />
-              <h4 class="font-bold mb-2">My Goal</h4>
+              <h4 class="font-bold mb-2">Mon Objectif</h4>
               <p class="text-sm text-slate-500">
-                To create software that is not only functional but also a joy to
-                use.
+                Créer des logiciels qui sont non seulement fonctionnels, mais
+                aussi agréables à utiliser.
               </p>
             </div>
             <div class="p-6 rounded-2xl bg-white/5 border border-white/10">
               <Zap class="text-brand-red mb-4" :size="24" />
-              <h4 class="font-bold mb-2">My Vision</h4>
+              <h4 class="font-bold mb-2">Ma Vision</h4>
               <p class="text-sm text-slate-500">
-                Pushing the boundaries of what's possible on the web through
-                innovation.
+                Repousser les limites du possible sur le web grâce à
+                l'innovation.
               </p>
             </div>
           </div>
