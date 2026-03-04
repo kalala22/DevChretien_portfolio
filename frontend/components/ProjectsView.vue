@@ -16,18 +16,18 @@ import { ExternalLink, Github } from "lucide-vue-next";
             :visible-once="{ opacity: 1, y: 0, transition: { duration: 600 } }"
             class="text-4xl font-bold mb-4"
           >
-            Featured <span class="text-brand-red">Projects</span>
+            Mes <span class="text-brand-red">Projets</span>
           </h2>
           <p class="text-slate-400 max-w-xl">
-            Selection of my most impactful works, from complex SaaS platforms to
-            creative experiments.
+            Sélection de mes réalisations les plus marquantes, des plateformes
+            SaaS complexes aux expériences créatives.
           </p>
         </div>
         <a
           href="#"
           class="text-brand-red font-medium hover:text-brand-red transition-colors flex items-center space-x-2"
         >
-          <span>View all projects</span>
+          <span>Voir tous les projets</span>
           <ExternalLink :size="16" />
         </a>
       </div>
@@ -84,14 +84,14 @@ import { ExternalLink, Github } from "lucide-vue-next";
                 class="flex items-center space-x-2 text-sm font-bold text-white hover:text-brand-red transition-colors"
               >
                 <ExternalLink :size="16" />
-                <span>Live Demo</span>
+                <span>Voir le projet</span>
               </a>
               <a
                 :href="project.githubUrl"
                 class="flex items-center space-x-2 text-sm font-bold text-slate-400 hover:text-brand-red transition-colors"
               >
                 <Github :size="16" />
-                <span>Source</span>
+                <span>Code source</span>
               </a>
             </div>
           </div>
