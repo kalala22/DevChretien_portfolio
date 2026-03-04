@@ -73,7 +73,7 @@ export const PROJECTS = [
 
 export const TIMELINE = [
   {
-    year: '2025 - Present',
+    year: 'De décembre 2025 - Present',
     title: 'Frontend Developer',
     company: 'Kadea Academy',
     description: "Ingénierie Pédagogique : Participation à la conception et à la structuration de modules de cours interactifs (JavaScript, Responsive Design). Gestion de Plateforme (LMS) : Mise en place opérationnelle et intégration des parcours de formation sur online.kadea.co. Accessibilité Numérique : Optimisation des contenus pour le programme ConnectU (accès gratuit via Vodacom), favorisant l'inclusion numérique. Assurance Qualité : Tests de conformité technique et éditoriale pour garantir une expérience d'apprentissage fluide."

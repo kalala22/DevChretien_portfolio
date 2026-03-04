@@ -1,5 +1,11 @@
 <script setup lang="ts">
-import { Terminal, Code2, Sparkles, ChevronRight } from "lucide-vue-next";
+import {
+  Terminal,
+  Code2,
+  Sparkles,
+  ChevronRight,
+  ArrowUpRight,
+} from "lucide-vue-next";
 </script>
 
 <template>
@@ -45,23 +51,31 @@ import { Terminal, Code2, Sparkles, ChevronRight } from "lucide-vue-next";
           in modern SaaS architectures and immersive user interfaces.
         </p>
 
-        <div class="flex flex-wrap gap-4 mb-12">
-          <a href="#projects" class="btn-primary flex items-center space-x-2">
-            <span>View Projects</span>
-            <ChevronRight :size="18" />
-          </a>
-          <a href="#contact" class="btn-secondary"> Contact Me </a>
-        </div>
-
-        <!-- Tech Stack Badge -->
-        <div class="flex items-center space-x-6 text-slate-500">
-          <div class="flex items-center space-x-2">
-            <Terminal :size="18" />
-            <span class="text-sm font-mono tracking-tight">TypeScript</span>
+        <div class="flex flex-col gap-6">
+          <div class="flex flex-wrap gap-4">
+            <a
+              href="/CvFiles/CVChretienKalala.pdf"
+              target="_blank"
+              class="btn-primary flex items-center space-x-2"
+            >
+              <span>Voir mon CV</span>
+              <ArrowUpRight :size="20" />
+            </a>
+            <a href="#contact" class="btn-secondary"> Contact Me </a>
           </div>
-          <div class="flex items-center space-x-2">
-            <Code2 :size="18" />
-            <span class="text-sm font-mono tracking-tight">Next.js / Nuxt</span>
+
+          <!-- Tech Stack Badge -->
+          <div class="flex items-center space-x-6 text-slate-500">
+            <div class="flex items-center space-x-2">
+              <Terminal :size="18" />
+              <span class="text-sm font-mono tracking-tight">TypeScript</span>
+            </div>
+            <div class="flex items-center space-x-2">
+              <Code2 :size="18" />
+              <span class="text-sm font-mono tracking-tight"
+                >Next.js / Nuxt</span
+              >
+            </div>
           </div>
         </div>
       </div>
